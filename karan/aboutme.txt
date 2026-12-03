@@ -1,0 +1,10 @@
+Name : karan patil
+Hello my name is karan patil.
+I have completed my bachelor's degree in computer science (BCS).
+I am an aspiring AWS Devops engineer.
+I have learned linux, git and github fundamentals.
+curretly, I am learning AWS Cloud and devops tools.
+I am intrested in cloud computing, CI/CD pipelines and automation.
+My strenghts are quick learning, problem-solving and teamwork.
+My carrer objective is to start my carrer as an aws devops engineer and continuously improve my technical skills.
+
